@@ -31,21 +31,21 @@ NMFとは、与えられた行列を非負という制約の元で因子分解�
 スペクトログラムを $\mathbf{Y}: [\Omega \times T] $
     とすると、
 
-<div>
+$$
 \begin{align}
 \mathbf{Y} \simeq \mathbf{H} \mathbf{U}
 \end{align}
-</div>
+$$
 
-となる、$\mathbf{H}: [\Omega \times K]、\mathbf{U}: [K \times T]$ を求めるのがNMFの問題。
+となる、$\mathbf{H}: [\Omega \times K]$、$\mathbf{U}: [K \times T]$ を求めるのがNMFの問題。
 ここで、Hが基底、Uがアクティビティ行列に相当する。
 NMFは、元の行列Yと分解後の行列の距離の最小化問題として定式化できる。
 
-<div>
+$$
 \begin{align}
 \mathbf{H}, \mathbf{U} = \mathop{\rm arg~min}\limits_{\mathbf{H}, \mathbf{U}} D (\mathbf{Y}|\mathbf{H}\mathbf{U}), \hspace{3mm} {\rm subect\ to} \hspace{3mm} H_{\omega,k}, U_{k, t} > 0
 \end{align}
-</div>
+$$
 
 すごくシンプル。Dは距離関数で色んなものがある。ユークリッド距離、KLダイバージェンス、板倉斎藤距離、βダイバージェンスとか。
 
@@ -54,21 +54,21 @@ NMFは、元の行列Yと分解後の行列の距離の最小化問題として�
 ここではユークリッド距離（Frobeniusノルムともいう）として、二乗誤差最小化問題を解くことにする。
 一番簡単なので。最小化すべき目的関数は次のようになる。
 
-<div>
+$$
 \begin{align}
 D (\mathbf{Y}|\mathbf{H}\mathbf{U}) =& || \mathbf{Y}-\mathbf{HU}||_{F} \\
 =& \sum_{\omega, k}|Y_{\omega,t} - \sum_{k}H_{\omega, k}U_{k, t}|^{2}
 \end{align}
-</div>
+$$
 
 行列同士の二乗誤差の最小化は、要素毎の二乗誤差の和の最小化ということですね。展開すると、次のようになる。
 
-<div>
+$$
 \begin{align}
 \sum_{\omega, k}|Y_{\omega,t} - \sum_{k}H_{\omega, k}U_{k, t}|^{2}
 = \sum_{\omega, t}(|Y_{\omega, t}|^2 -2Y_{\omega, t} \sum_{k}H_{\omega, k}U_{k, t} + |\sum_{k}H_{\omega, k}U_{k, t}|^2)
 \end{align}
-</div>
+$$
 
 微分してゼロ！としたいところだけど、3つ目の項を見ると、絶対値の中に和が入っているので、そうはいかない。
 なので、補助関数法を使う。
@@ -76,20 +76,20 @@ D (\mathbf{Y}|\mathbf{H}\mathbf{U}) =& || \mathbf{Y}-\mathbf{HU}||_{F} \\
 
 3項目に対してイェンセンの不等式を適応すると、
 
-<div>
+$$
 \begin{align}
 |\sum_{k}H_{\omega,k}U_{k,t}|^{2} \le \sum_{k} \frac{H_{\omega,k}^{2}U_{k, t}^{2}}{\lambda_{k, \omega, t}}
 \end{align}
-</div>
+$$
 
-これで、右辺は $ H\_{\omega,k}, U\_{k, t} $ について二次関数になったので、微分できてはっぴー。
+これで、右辺は $ H_{\omega,k}, U_{k, t} $ について二次関数になったので、微分できてはっぴー。
 上の不等式を使えば、実際に最小化する目的関数は、次のようになる。
 
-<div>
+$$
 \begin{align}
 G := \sum_{\omega, t}(|Y_{\omega, t}|^2 -2Y_{\omega, t} \sum_{k}H_{\omega, k}U_{k, t} + \sum_{k} \frac{H_{\omega,k}^{2}U_{k, t}^{2}}{\lambda_{k, \omega, t}})
 \end{align}
-</div>
+$$
 
 Gを最小化すれば、間接的に元の目的関数も小さくなる。
 
@@ -99,38 +99,38 @@ Gを最小化すれば、間接的に元の目的関数も小さくなる。
 まず、目的関数を上から押さえるイメージで、イェンセンの不等式の等号条件から補助変数の更新式を求める。
 この場合、kに関して和が1になることに注意して、
 
-<div>
+$$
 \begin{align}
 \lambda_{k,\omega,t} = \frac{H_{\omega, k}U_{k, t}}{\sum_{k'}H_{\omega, k'}U_{k', t}}
 \end{align}
-</div>
+$$
 
-次に、目的関数Gを $H\_{\omega,k}, U\_{k,t} $で偏微分する。
+次に、目的関数Gを $H_{\omega,k}, U_{k,t} $で偏微分する。
 
-<div>
+$$
 \begin{align}
 \frac{\partial G}{\partial H_{\omega,k}} &= \sum_{t} (-2 Y_{\omega,t}U_{k,t} + 2 \frac{H_{\omega, k}U_{k, t}^2}{\lambda_{k,\omega,t}}) &= 0\\
 \frac{\partial G}{\partial U_{k, t}} &= \sum_{\omega} (-2 Y_{\omega,t}H_{\omega,k} + 2 \frac{H_{\omega, k}^2U_{k, t}}{\lambda_{k,\omega,t}}) &= 0
 \end{align}
-</div>
+$$
 
 少し変形すれば、以下の式を得る。
 
-<div>
+$$
 \begin{align}
 H_{\omega,k} = \frac{\sum_{t}Y_{\omega,t}U_{k,t}}{\sum_{t}\frac{U_{k, t}^2}{\lambda_{k,\omega,t}}}, \hspace{3mm}
 U_{k,t} = \frac{\sum_{\omega}Y_{\omega,t}H_{\omega,k}}{\sum_{\omega}\frac{H_{\omega, k}^2}{\lambda_{k,\omega,t}}}
 \end{align}
-</div>
+$$
 
 補助変数を代入すれば、出来上がり。
 
-<div>
+$$
 \begin{align}
 H_{\omega,k} = H_{\omega,k} \frac{\sum_{t}Y_{\omega,t}U_{k,t}}{\sum_{t}U_{k, t}\sum_{k'}H_{\omega, k'}U_{k', t}}, \hspace{3mm}
 U_{k,t} = U_{k,t}\frac{\sum_{\omega}Y_{\omega,t}H_{\omega,k}}{\sum_{\omega}H_{\omega, k}\sum_{k'}H_{\omega, k'}U_{k', t}}
 \end{align}
-</div>
+$$
 
 ## 行列表記で
 
@@ -139,12 +139,12 @@ U_{k,t} = U_{k,t}\frac{\sum_{\omega}Y_{\omega,t}H_{\omega,k}}{\sum_{\omega}H_{\o
 行列の積は、AB（A: [m x n] 行列、B: [n x l] 行列）のようにAの列数とBの行数が等しくなることに注意して、
 ほんの少し変形すれば最終的には次のように書ける。
 
-<div>
+$$
 \begin{align}
 H_{\omega,k} &= H_{\omega,k} \frac{[\mathbf{Y}\mathbf{U}^{\mathrm{T}}]_{\omega,k}}{[\mathbf{H}\mathbf{U}\mathbf{U}^{\mathrm{T}}]_{\omega,k}}, \\
 U_{k,t} &= U_{k,t}\frac{[\mathbf{H}^{\mathrm{T}}\mathbf{Y}]_{k, t}}{[\mathbf{H}^{\mathrm{T}}\mathbf{H}\mathbf{U}]_{k,t}}
 \end{align}
-</div>
+$$
 
 乗法更新式というやつですね。
 元々の行列の要素が非負なら、掛けても非負のままですよってこと。

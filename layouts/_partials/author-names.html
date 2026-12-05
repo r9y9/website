@@ -1,0 +1,9 @@
+{{- $names := slice -}}
+{{- range .Params.authors -}}
+  {{- $name := . -}}
+  {{- with site.GetPage (printf "/authors/%s" .) -}}
+    {{- $name = .Title -}}
+  {{- end -}}
+  {{- $names = $names | append $name -}}
+{{- end -}}
+{{- return (delimit $names ", ") -}}

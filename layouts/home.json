@@ -1,0 +1,9 @@
+{{- $entries := slice -}}
+{{- range where site.RegularPages "Section" "in" (slice "project" "post" "event") -}}
+  {{- $entries = $entries | append (dict
+    "title" .Title
+    "url" (or .Params.external_link .RelPermalink)
+    "text" (delimit (slice (partial "author-names.html" .) (delimit (or .Params.tags slice) " ") (.Summary | plainify) .Plain) " " | htmlUnescape | replaceRE `\s+` " ")
+  ) -}}
+{{- end -}}
+{{- jsonify $entries -}}

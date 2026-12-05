@@ -1,0 +1,18 @@
+{{- $links := slice -}}
+{{- range slice
+  (dict "label" "Project website" "url" .Params.external_link)
+  (dict "label" "Paper" "url" .Params.url_pdf)
+  (dict "label" "Code" "url" .Params.url_code)
+  (dict "label" "Slides" "url" .Params.url_slides)
+  (dict "label" "Video" "url" .Params.url_video)
+-}}
+  {{- if .url }}{{ $links = $links | append . }}{{ end -}}
+{{- end -}}
+{{- range .Params.links -}}
+  {{- $links = $links | append (dict "label" .name "url" .url) -}}
+{{- end -}}
+{{- with $links }}
+  <ul class="resource-links">
+    {{ range . }}<li><a href="{{ .url }}">{{ .label }}</a></li>{{ end }}
+  </ul>
+{{- end -}}

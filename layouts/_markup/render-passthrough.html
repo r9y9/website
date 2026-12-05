@@ -1,0 +1,11 @@
+{{- $block := eq .Type "block" -}}
+{{- $options := dict "displayMode" $block "macros" (dict "\\argmax" "\\operatorname*{argmax}") -}}
+{{- if $block }}<div class="math-display">{{ end -}}
+{{- with try (transform.ToMath .Inner $options) -}}
+  {{- with .Err -}}
+    {{- errorf "Invalid LaTeX at %s: %s" $.Position . -}}
+  {{- else -}}
+    {{- .Value -}}
+  {{- end -}}
+{{- end -}}
+{{- if $block }}</div>{{ end -}}

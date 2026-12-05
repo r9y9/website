@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ .Site.Language.Locale }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ .Site.Title }}</title>
+    <meta name="description" content="{{ or .Description (and .IsPage .Summary) .Site.Params.description | plainify | htmlUnescape }}">
+    <link rel="canonical" href="{{ .Permalink }}">
+    {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="{{ .MediaType.Type }}" title="{{ $.Title }}" href="{{ .Permalink }}">{{ end }}
+    {{ with resources.Get "media/icon.png" }}<link rel="icon" href="{{ .RelPermalink }}" type="image/png">{{ end }}
+    {{ with resources.Get "css/site.css" | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+    {{ end }}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell site-header-inner">
+        <a class="wordmark" href="{{ site.Home.RelPermalink }}">{{ .Site.Title }}</a>
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            {{ with site.GetPage "/project" }}<li><a href="{{ .RelPermalink }}"{{ if eq $.Section "project" }} aria-current="true"{{ end }}>Projects</a></li>{{ end }}
+            {{ with site.GetPage "/post" }}<li><a href="{{ .RelPermalink }}"{{ if eq $.Section "post" }} aria-current="true"{{ end }}>Posts</a></li>{{ end }}
+            {{ with site.GetPage "/search" }}<li><a href="{{ .RelPermalink }}"{{ if eq $ . }} aria-current="page"{{ end }}>Search</a></li>{{ end }}
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="shell" tabindex="-1">
+      {{ block "main" . }}{{ end }}
+    </main>
+    <footer class="site-footer">
+      <div class="shell site-footer-inner">
+        <small>{{ .Site.Copyright }}</small>
+        <nav aria-label="More from this site">
+          <ul class="nav-links">
+            {{ with site.GetPage "/event" }}<li><a href="{{ .RelPermalink }}">Talks</a></li>{{ end }}
+            {{ with site.Home.OutputFormats.Get "rss" }}<li><a href="{{ .RelPermalink }}">RSS</a></li>{{ end }}
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

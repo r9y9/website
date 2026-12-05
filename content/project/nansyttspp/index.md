@@ -2,7 +2,7 @@
 # Documentation: https://wowchemy.com/docs/managing-content/
 
 title: "Description-based Controllable Text-to-Speech with Cross-Lingual Voice Control"
-summary: "Accepted to ICASSP 2025"
+summary: "ICASSP 2025"
 authors:
 - admin
 - Yuma Shirahata
@@ -45,7 +45,7 @@ url_video: ""
 slides: ""
 ---
 
-Preprint: [arXiv:2409.17452](https://arxiv.org/abs/2409.17452) (Accepted to [ICASSP 2025](https://2025.ieeeicassp.org/))
+[Paper (ICASSP 2025)](https://doi.org/10.1109/ICASSP49660.2025.10887783) · [Preprint (arXiv:2409.17452)](https://arxiv.org/abs/2409.17452)
 
 - [Abstract](#abstract)
 - [Figure](#figure)
@@ -64,9 +64,8 @@ We propose a novel description-based controllable text-to-speech (TTS) method wi
 
 ## Figure
 
-<div align="center">
 <figure>
-  <img src="/images/nansyttspp/nansyttspp.png" width="100%" /></div>
+  <img src="/images/nansyttspp/nansyttspp.png" alt="Diagram of the cross-lingual voice control framework">
   <figcaption>Figure 1: Overview of our proposed TTS framework. A NANSY++ model (blue) is used as the backbone model to obtain disentangled representations and convert them back to the waveform. The TTS acoustic model (red) converts text to NANSY++ features. It utilizes a style encoder and feature aggregators (aggr.) to extract style embeddings. The description control model (green) predicts style and timbre embeddings from the input text descriptions.</figcaption>
 </figure>
 
@@ -76,62 +75,62 @@ We propose a novel description-based controllable text-to-speech (TTS) method wi
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, very middle-aged, very thick, very tensed, very powerful, bright, slightly soft, muffled, fluent. A man speaks quickly with average pitch."</p>
 <table><thead>
 <tr><th>Reference</th><th><font color="#0000cd">CL-NANSY-TTS-w2v (ours)</font></th><th>CL-NANSY-TTS</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/Reference/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-NANSY-TTS/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/Reference/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-NANSY-TTS/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>CL-PromptTTS++-w2v</th><th>ML-PromptTTS++</th><th>CL-PromptTTS++</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/CL-PromptTTS++-w2v/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/ML-PromptTTS++/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-PromptTTS++/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-PromptTTS++-w2v/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/ML-PromptTTS++/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-PromptTTS++/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>ZS-NANSY-TTS-w2v</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/ZS-NANSY-TTS-w2v/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/ZS-NANSY-TTS-w2v/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
 <td></td><td></td></tr></tbody></table><p>Utterance ID: 1284_1180_000053_000001</p>
 <p>``Descriptions of the speaker's voice are slightly masculine, feminine, very gender-neutral, adult-like, slightly thick, slightly tensed, slightly weak, bright, slightly soft, very clear. A woman speaks with low pitch and normal speed."</p>
 <table><thead>
 <tr><th>Reference</th><th><font color="#0000cd">CL-NANSY-TTS-w2v (ours)</font></th><th>CL-NANSY-TTS</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/Reference/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-NANSY-TTS/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/Reference/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-NANSY-TTS/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>CL-PromptTTS++-w2v</th><th>ML-PromptTTS++</th><th>CL-PromptTTS++</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/CL-PromptTTS++-w2v/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/ML-PromptTTS++/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-PromptTTS++/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-PromptTTS++-w2v/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/ML-PromptTTS++/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-PromptTTS++/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>ZS-NANSY-TTS-w2v</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/ZS-NANSY-TTS-w2v/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/ZS-NANSY-TTS-w2v/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
 <td></td><td></td></tr></tbody></table><p>Utterance ID: 1089_134686_000021_000000</p>
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, middle-aged, very thick, slightly tensed, slightly weak, slightly bright, slightly soft, slightly clear, slightly fluent. A low-pitched man speaks slowly."</p>
 <table><thead>
 <tr><th>Reference</th><th><font color="#0000cd">CL-NANSY-TTS-w2v (ours)</font></th><th>CL-NANSY-TTS</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/Reference/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-NANSY-TTS/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/Reference/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-NANSY-TTS/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>CL-PromptTTS++-w2v</th><th>ML-PromptTTS++</th><th>CL-PromptTTS++</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/CL-PromptTTS++-w2v/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/ML-PromptTTS++/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-PromptTTS++/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-PromptTTS++-w2v/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/ML-PromptTTS++/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-PromptTTS++/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>ZS-NANSY-TTS-w2v</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/ZS-NANSY-TTS-w2v/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/ZS-NANSY-TTS-w2v/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
 <td></td><td></td></tr></tbody></table><p>Utterance ID: 1580_141084_000031_000000</p>
 <p>``Descriptions of the speaker's voice are very feminine, adult-like, slightly middle-aged, thin, very tensed, very powerful, very bright, very hard, very clear, very fluent. A woman speaks with normal pitch and normal speaking speed."</p>
 <table><thead>
 <tr><th>Reference</th><th><font color="#0000cd">CL-NANSY-TTS-w2v (ours)</font></th><th>CL-NANSY-TTS</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/Reference/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-NANSY-TTS/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/Reference/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-NANSY-TTS/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>CL-PromptTTS++-w2v</th><th>ML-PromptTTS++</th><th>CL-PromptTTS++</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/CL-PromptTTS++-w2v/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/ML-PromptTTS++/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en/CL-PromptTTS++/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-PromptTTS++-w2v/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/ML-PromptTTS++/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en/CL-PromptTTS++/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>ZS-NANSY-TTS-w2v</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en/ZS-NANSY-TTS-w2v/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en/ZS-NANSY-TTS-w2v/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
 <td></td><td></td></tr></tbody></table>
 
 ### Japanese TTS
@@ -140,50 +139,50 @@ Note that the descriptions of speaker characteristics are taken from the English
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, very middle-aged, very thick, very tensed, very powerful, bright, slightly soft, muffled, fluent. A man speaks quickly with average pitch."</p>
 <table><thead>
 <tr><th>Reference</th><th><font color="#0000cd">CL-NANSY-TTS-w2v (ours)</font></th><th>CL-NANSY-TTS</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja/Reference/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-NANSY-TTS/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja/Reference/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-NANSY-TTS/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>CL-PromptTTS++</th><th>CL-PromptTTS++-w2v</th><th>ZS-NANSY-TTS-w2v</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja/CL-PromptTTS++/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-PromptTTS++-w2v/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/ZS-NANSY-TTS-w2v/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-PromptTTS++/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-PromptTTS++-w2v/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/ZS-NANSY-TTS-w2v/260_123288_000004_000001.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><p>Utterance ID: 1284_1180_000053_000001</p>
 <p>``Descriptions of the speaker's voice are slightly masculine, feminine, very gender-neutral, adult-like, slightly thick, slightly tensed, slightly weak, bright, slightly soft, very clear. A woman speaks with low pitch and normal speed."</p>
 <table><thead>
 <tr><th>Reference</th><th><font color="#0000cd">CL-NANSY-TTS-w2v (ours)</font></th><th>CL-NANSY-TTS</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja/Reference/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-NANSY-TTS/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja/Reference/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-NANSY-TTS/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>CL-PromptTTS++</th><th>CL-PromptTTS++-w2v</th><th>ZS-NANSY-TTS-w2v</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja/CL-PromptTTS++/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-PromptTTS++-w2v/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/ZS-NANSY-TTS-w2v/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-PromptTTS++/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-PromptTTS++-w2v/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/ZS-NANSY-TTS-w2v/1284_1180_000053_000001.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><p>Utterance ID: 1089_134686_000021_000000</p>
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, middle-aged, very thick, slightly tensed, slightly weak, slightly bright, slightly soft, slightly clear, slightly fluent. A low-pitched man speaks slowly."</p>
 <table><thead>
 <tr><th>Reference</th><th><font color="#0000cd">CL-NANSY-TTS-w2v (ours)</font></th><th>CL-NANSY-TTS</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja/Reference/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-NANSY-TTS/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja/Reference/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-NANSY-TTS/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>CL-PromptTTS++</th><th>CL-PromptTTS++-w2v</th><th>ZS-NANSY-TTS-w2v</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja/CL-PromptTTS++/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-PromptTTS++-w2v/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/ZS-NANSY-TTS-w2v/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-PromptTTS++/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-PromptTTS++-w2v/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/ZS-NANSY-TTS-w2v/1089_134686_000021_000000.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><p>Utterance ID: 1580_141084_000031_000000</p>
 <p>``Descriptions of the speaker's voice are very feminine, adult-like, slightly middle-aged, thin, very tensed, very powerful, very bright, very hard, very clear, very fluent. A woman speaks with normal pitch and normal speaking speed."</p>
 <table><thead>
 <tr><th>Reference</th><th><font color="#0000cd">CL-NANSY-TTS-w2v (ours)</font></th><th>CL-NANSY-TTS</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja/Reference/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-NANSY-TTS/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja/Reference/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-NANSY-TTS/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>CL-PromptTTS++</th><th>CL-PromptTTS++-w2v</th><th>ZS-NANSY-TTS-w2v</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja/CL-PromptTTS++/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/CL-PromptTTS++-w2v/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja/ZS-NANSY-TTS-w2v/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-PromptTTS++/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/CL-PromptTTS++-w2v/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja/ZS-NANSY-TTS-w2v/1580_141084_000031_000000.wav" type="audio/wav"></audio></td>
 </tr></tbody></table>
 
 ## Style controllability samples
@@ -192,46 +191,46 @@ Note that the descriptions of speaker characteristics are taken from the English
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, very middle-aged, very thick, very tensed, very powerful, bright, slightly soft, muffled, fluent"</p>
 <ol><li> He speaks with a very low pitch</li><li> He speaks with a low pitch</li><li> He speaks with a normal pitch</li><li> He speaks with a high pitch</li><li> He speaks with a very high pitch</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1284_1180_000053_000001</p>
 <p>``Descriptions of the speaker's voice are slightly masculine, feminine, very gender-neutral, adult-like, slightly thick, slightly tensed, slightly weak, bright, slightly soft, very clear"</p>
 <ol><li> He speaks with a very low pitch</li><li> He speaks with a low pitch</li><li> He speaks with a normal pitch</li><li> He speaks with a high pitch</li><li> He speaks with a very high pitch</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1089_134686_000021_000000</p>
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, middle-aged, very thick, slightly tensed, slightly weak, slightly bright, slightly soft, slightly clear, slightly fluent"</p>
 <ol><li> He speaks with a very low pitch</li><li> He speaks with a low pitch</li><li> He speaks with a normal pitch</li><li> He speaks with a high pitch</li><li> He speaks with a very high pitch</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1580_141084_000031_000000</p>
 <p>``Descriptions of the speaker's voice are very feminine, adult-like, slightly middle-aged, thin, very tensed, very powerful, very bright, very hard, very clear, very fluent"</p>
 <ol><li> He speaks with a very low pitch</li><li> He speaks with a low pitch</li><li> He speaks with a normal pitch</li><li> He speaks with a high pitch</li><li> He speaks with a very high pitch</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table>
 
 ### Speed control (en)
@@ -239,46 +238,46 @@ Note that the descriptions of speaker characteristics are taken from the English
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, very middle-aged, very thick, very tensed, very powerful, bright, slightly soft, muffled, fluent"</p>
 <ol><li> He speaks with a very slow speaking speed</li><li> He speaks with a slow speaking speed</li><li> He speaks with a normal speaking speed</li><li> He speaks with a fast speaking speed</li><li> He speaks with a very fast speaking speed</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1284_1180_000053_000001</p>
 <p>``Descriptions of the speaker's voice are slightly masculine, feminine, very gender-neutral, adult-like, slightly thick, slightly tensed, slightly weak, bright, slightly soft, very clear"</p>
 <ol><li> He speaks with a very slow speaking speed</li><li> He speaks with a slow speaking speed</li><li> He speaks with a normal speaking speed</li><li> He speaks with a fast speaking speed</li><li> He speaks with a very fast speaking speed</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1089_134686_000021_000000</p>
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, middle-aged, very thick, slightly tensed, slightly weak, slightly bright, slightly soft, slightly clear, slightly fluent"</p>
 <ol><li> He speaks with a very slow speaking speed</li><li> He speaks with a slow speaking speed</li><li> He speaks with a normal speaking speed</li><li> He speaks with a fast speaking speed</li><li> He speaks with a very fast speaking speed</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1580_141084_000031_000000</p>
 <p>``Descriptions of the speaker's voice are very feminine, adult-like, slightly middle-aged, thin, very tensed, very powerful, very bright, very hard, very clear, very fluent"</p>
 <ol><li> He speaks with a very slow speaking speed</li><li> He speaks with a slow speaking speed</li><li> He speaks with a normal speaking speed</li><li> He speaks with a fast speaking speed</li><li> He speaks with a very fast speaking speed</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/en_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table>
 
 ### Pitch control (ja)
@@ -286,46 +285,46 @@ Note that the descriptions of speaker characteristics are taken from the English
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, very middle-aged, very thick, very tensed, very powerful, bright, slightly soft, muffled, fluent"</p>
 <ol><li> He speaks with a very low pitch</li><li> He speaks with a low pitch</li><li> He speaks with a normal pitch</li><li> He speaks with a high pitch</li><li> He speaks with a very high pitch</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_p4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1284_1180_000053_000001</p>
 <p>``Descriptions of the speaker's voice are slightly masculine, feminine, very gender-neutral, adult-like, slightly thick, slightly tensed, slightly weak, bright, slightly soft, very clear"</p>
 <ol><li> He speaks with a very low pitch</li><li> He speaks with a low pitch</li><li> He speaks with a normal pitch</li><li> He speaks with a high pitch</li><li> He speaks with a very high pitch</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_p4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1089_134686_000021_000000</p>
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, middle-aged, very thick, slightly tensed, slightly weak, slightly bright, slightly soft, slightly clear, slightly fluent"</p>
 <ol><li> He speaks with a very low pitch</li><li> He speaks with a low pitch</li><li> He speaks with a normal pitch</li><li> He speaks with a high pitch</li><li> He speaks with a very high pitch</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_p4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1580_141084_000031_000000</p>
 <p>``Descriptions of the speaker's voice are very feminine, adult-like, slightly middle-aged, thin, very tensed, very powerful, very bright, very hard, very clear, very fluent"</p>
 <ol><li> He speaks with a very low pitch</li><li> He speaks with a low pitch</li><li> He speaks with a normal pitch</li><li> He speaks with a high pitch</li><li> He speaks with a very high pitch</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_p4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table>
 
 ### Speed control (ja)
@@ -333,44 +332,44 @@ Note that the descriptions of speaker characteristics are taken from the English
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, very middle-aged, very thick, very tensed, very powerful, bright, slightly soft, muffled, fluent"</p>
 <ol><li> He speaks with a very slow speaking speed</li><li> He speaks with a slow speaking speed</li><li> He speaks with a normal speaking speed</li><li> He speaks with a fast speaking speed</li><li> He speaks with a very fast speaking speed</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/260_123288_000004_000001_s4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1284_1180_000053_000001</p>
 <p>``Descriptions of the speaker's voice are slightly masculine, feminine, very gender-neutral, adult-like, slightly thick, slightly tensed, slightly weak, bright, slightly soft, very clear"</p>
 <ol><li> He speaks with a very slow speaking speed</li><li> He speaks with a slow speaking speed</li><li> He speaks with a normal speaking speed</li><li> He speaks with a fast speaking speed</li><li> He speaks with a very fast speaking speed</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1284_1180_000053_000001_s4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1089_134686_000021_000000</p>
 <p>``Descriptions of the speaker's voice are very masculine, very adult-like, middle-aged, very thick, slightly tensed, slightly weak, slightly bright, slightly soft, slightly clear, slightly fluent"</p>
 <ol><li> He speaks with a very slow speaking speed</li><li> He speaks with a slow speaking speed</li><li> He speaks with a normal speaking speed</li><li> He speaks with a fast speaking speed</li><li> He speaks with a very fast speaking speed</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1089_134686_000021_000000_s4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table><p>Utterance ID: 1580_141084_000031_000000</p>
 <p>``Descriptions of the speaker's voice are very feminine, adult-like, slightly middle-aged, thin, very tensed, very powerful, very bright, very hard, very clear, very fluent"</p>
 <ol><li> He speaks with a very slow speaking speed</li><li> He speaks with a slow speaking speed</li><li> He speaks with a normal speaking speed</li><li> He speaks with a fast speaking speed</li><li> He speaks with a very fast speaking speed</li></ol><table><thead>
 <tr><th>1</th><th>2</th><th>3</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s0.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s1.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s2.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s0.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s1.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s2.wav" type="audio/wav"></audio></td>
 </tr></tbody></table><table><thead>
 <tr><th>4</th><th>5</th></tr>
-</thead><tbody><tr><td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s3.wav" type="audio/wav"></audio></td>
-<td><audio controls=""><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s4.wav" type="audio/wav"></audio></td>
+</thead><tbody><tr><td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s3.wav" type="audio/wav"></audio></td>
+<td><audio controls preload="none"><source src="/audio/nansyttspp/ja_style_control/CL-NANSY-TTS-w2v (ours)/1580_141084_000031_000000_s4.wav" type="audio/wav"></audio></td>
 <td></td></tr></tbody></table>
