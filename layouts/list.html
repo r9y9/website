@@ -1,0 +1,29 @@
+{{ define "main" }}
+  <h1 class="page-heading">{{ .Title }}</h1>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{ $pages := .Pages.ByDate.Reverse }}
+  {{ if eq .Kind "taxonomy" }}{{ $pages = .Pages.ByTitle }}{{ end }}
+  {{ with $pages }}
+    {{ $pager := $.Paginate . }}
+    {{ if eq $.Kind "taxonomy" }}
+      <ul class="tags">
+        {{ range $pager.Pages }}
+          <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+        {{ end }}
+      </ul>
+    {{ else }}
+      <ul class="entries">
+        {{ range $pager.Pages }}
+          <li>{{ partial "entry.html" . }}</li>
+        {{ end }}
+      </ul>
+    {{ end }}
+    {{ if gt $pager.TotalPages 1 }}
+      <nav class="pager" aria-label="Pagination">
+        {{ with $pager.Prev }}<a href="{{ .URL }}" rel="prev">← Previous</a>{{ else }}<span></span>{{ end }}
+        <span>{{ $pager.PageNumber }} / {{ $pager.TotalPages }}</span>
+        {{ with $pager.Next }}<a href="{{ .URL }}" rel="next">Next →</a>{{ else }}<span></span>{{ end }}
+      </nav>
+    {{ end }}
+  {{ end }}
+{{ end }}

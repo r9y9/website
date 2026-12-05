@@ -1,0 +1,29 @@
+{{ define "main" }}
+  <article class="article"{{ if and (in (slice "post" "event") .Section) (findRE `[\p{Hiragana}\p{Katakana}\p{Han}]` .Title) }} lang="ja"{{ end }}>
+    <header class="article-header">
+      {{ if in (slice "post" "project" "event") .Section }}
+        {{ with .CurrentSection }}<a class="back-link" href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+      {{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ if not .Date.IsZero }}
+        <p class="meta">
+          <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "January 2, 2006" }}{{ if and (eq .Section "event") (not .Params.all_day) }} · {{ .Date.Format "15:04 MST" }}{{ end }}</time>
+          {{ if .Params.date_end }}– {{ (time.AsTime .Params.date_end).Format "15:04 MST" }}{{ end }}
+        </p>
+      {{ end }}
+      {{ with partial "author-names.html" . }}<p class="meta">{{ . }}</p>{{ end }}
+      {{ with .Params.event }}
+        <p>{{ with $.Params.event_url }}<a href="{{ . }}">{{ $.Params.event }}</a>{{ else }}{{ . }}{{ end }}</p>
+      {{ end }}
+      {{ with .Params.location }}<p>{{ . }}</p>{{ end }}
+      {{ with .Params.abstract }}<p>{{ . | markdownify }}</p>{{ end }}
+      {{ partial "resource-links.html" . }}
+    </header>
+    <div class="prose">{{ .Content }}</div>
+    {{ with .GetTerms "tags" }}
+      <ul class="tags article-tags" aria-label="Tags">
+        {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+      </ul>
+    {{ end }}
+  </article>
+{{ end }}

@@ -1,0 +1,41 @@
+baseURL = 'https://r9y9.github.io/'
+title = 'LESS IS MORE'
+locale = 'en'
+copyright = 'Copyright © Ryuichi Yamamoto'
+publishDir = 'dist'
+enableRobotsTXT = true
+hasCJKLanguage = true
+removePathAccents = true
+summaryLength = 30
+
+[params]
+description = 'Ryuichi Yamamoto’s research projects and writing on speech synthesis, voice conversion, singing voice synthesis, and machine learning.'
+
+[outputs]
+home = ['html', 'rss', 'json']
+
+[permalinks.page]
+post = '/blog/:year/:month/:day/:contentbasename/'
+project = '/projects/:contentbasename/'
+event = '/talk/:contentbasename/'
+
+[permalinks.term]
+tags = '/tag/:slug/'
+categories = '/category/:slug/'
+publication_types = '/publication-type/:slug/'
+
+[taxonomies]
+tag = 'tags'
+category = 'categories'
+publication_type = 'publication_types'
+
+[markup.goldmark.renderer]
+# Existing Markdown includes audio players, figures, and video embeds.
+unsafe = true
+
+[markup.goldmark.extensions.passthrough]
+enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['\[', '\]'], ['$$', '$$']]
+inline = [['\(', '\)'], ['$', '$']]

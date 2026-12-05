@@ -17,11 +17,11 @@ summary:  "[A Practical Guide to Wavelet Analysis](https://paos.colorado.edu/res
 ## ウェーブレットの条件
 マザーウェーブレットはmorletを使う
 
-<div>
+$$
 \begin{align}
 \psi_{0}(\eta) = \pi^{-1/4}e^{i\omega_{0}\eta}e^{-\eta^{2}/2}
 \end{align}
-</div>
+$$
 
 文献に従って$\omega_{0} = 6.0$とした。
 

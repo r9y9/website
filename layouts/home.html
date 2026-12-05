@@ -1,0 +1,52 @@
+{{ define "main" }}
+  {{ with site.GetPage "/authors/admin" }}
+    <section id="about" class="introduction" aria-labelledby="about-title">
+      <div>
+        <h1 id="about-title">{{ .Title }}</h1>
+        <p class="role">{{ .Params.role }}</p>
+        <ul class="affiliations">
+          {{ range .Params.organizations }}
+            <li><a href="{{ .url }}">{{ .name }}</a></li>
+          {{ end }}
+        </ul>
+      </div>
+      {{ with .Resources.GetMatch "avatar.jpg" }}
+        {{ $avatar := .Fill "280x280 Center webp q85" }}
+        <img class="avatar" src="{{ $avatar.RelPermalink }}" width="{{ $avatar.Width }}" height="{{ $avatar.Height }}" alt="" fetchpriority="high">
+      {{ end }}
+      <div class="bio prose">{{ .Content }}</div>
+      <dl class="profile-details">
+        <div>
+          <dt>Research interests</dt>
+          <dd>{{ delimit .Params.interests ", " }}</dd>
+        </div>
+        <div>
+          <dt>Education</dt>
+          {{ range .Params.education.courses }}
+            <dd>{{ .course }} · {{ .institution }} · {{ .year }}</dd>
+          {{ end }}
+        </div>
+      </dl>
+    </section>
+  {{ end }}
+
+  {{ range slice
+    (dict "path" "/project" "id" "projects" "heading" "Projects" "link" "All projects")
+    (dict "path" "/post" "id" "posts" "heading" "Recent posts" "link" "All posts")
+  }}
+    {{ $section := . }}
+    {{ with site.GetPage .path }}
+      <section id="{{ $section.id }}" class="home-section" aria-labelledby="{{ $section.id }}-title">
+        <header class="section-heading">
+          <h2 id="{{ $section.id }}-title">{{ $section.heading }}</h2>
+          <a href="{{ .RelPermalink }}">{{ $section.link }} <span aria-hidden="true">→</span></a>
+        </header>
+        <ul class="entries">
+          {{ range first 5 .RegularPages.ByDate.Reverse }}
+            <li>{{ partial "entry.html" . }}</li>
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+  {{ end }}
+{{ end }}

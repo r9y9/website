@@ -1,0 +1,15 @@
+{{ define "main" }}
+  <h1 class="page-heading">{{ .Title }}</h1>
+  {{ with site.Home.OutputFormats.Get "JSON" }}
+    <div class="search" data-index="{{ .RelPermalink }}">
+      <label for="search-query">Search projects, posts, and talks</label>
+      <input id="search-query" type="search" disabled>
+      <p class="meta" role="status"></p>
+      <ul class="entries"></ul>
+      <noscript><p>Search requires JavaScript. Browse the listings from the navigation.</p></noscript>
+    </div>
+  {{ end }}
+  {{ with resources.Get "js/search.js" | minify | fingerprint }}
+    <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+  {{ end }}
+{{ end }}

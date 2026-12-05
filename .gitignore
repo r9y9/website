@@ -3,6 +3,7 @@
 
 # Hugo
 /resources/
+/dist/
 public/
 jsconfig.json
 node_modules/

@@ -31,11 +31,11 @@ projects: []
 
 ## Summary
 
-- 新: {{< icon name="github" pack="fab" >}} https://github.com/r9y9/website
+- 新: https://github.com/r9y9/website
   - [トップページ]({{< relref "/" >}})
   - [ブログ一覧]({{< relref "/post/" >}})
   - [デモページ一覧]({{< relref "/project/" >}})
-- 旧: {{< icon name="github" pack="fab" >}} https://github.com/r9y9/blog + {{< icon name="github" pack="fab" >}} https://github.com/r9y9/demos-src
+- 旧: https://github.com/r9y9/blog + https://github.com/r9y9/demos-src
 
 これまで、ブログとデモページ[^1]をそれぞれ個別に [Hugo](https://gohugo.io/) で管理していましたが、それらを統合して一つの Hugo site として管理するように変更しました。
 内部的に色々変わっていますが、URL はほぼ変わらないようにしています。
@@ -86,8 +86,8 @@ projects: []
 - ウェブサイトはいい感じになった。プロフィールの追加ができたことはもちろん、モバイル端末で見てもレイアウトが崩れなくなったのは地味に嬉しい
 - ブログとデモサイトを一つの Hugo site として管理することで、相互のコンテンツを行き来しやすくなった。具体的には、記事の終わりに、`Related` というセクションに関連するブログ記事やデモページのリンクが表示されるようになった。また、ページのヘッダーから、相互のコンテンツを行き来することもできる。
 - 管理するリポジトリの数が4から2に減った。
-  - 旧: {{< icon name="github" pack="fab" >}}[blog](https://github.com/r9y9/blog), {{< icon name="github" pack="fab" >}}[r9y9.github.io](https://github.com/r9y9/r9y9.github.io), {{< icon name="github" pack="fab" >}}[demos-src](https://github.com/r9y9/demos-src), {{< icon name="github" pack="fab" >}}[demos](https://github.com/r9y9/demos)
-  - 新: {{< icon name="github" pack="fab" >}}[website](https://github.com/r9y9/website), {{< icon name="github" pack="fab" >}}[r9y9.github.io](https://github.com/r9y9/r9y9.github.io)
+  - 旧: [blog](https://github.com/r9y9/blog), [r9y9.github.io](https://github.com/r9y9/r9y9.github.io), [demos-src](https://github.com/r9y9/demos-src), [demos](https://github.com/r9y9/demos)
+  - 新: [website](https://github.com/r9y9/website), [r9y9.github.io](https://github.com/r9y9/r9y9.github.io)
 
 
 ### 悪かったこと

@@ -1,0 +1,11 @@
+{{ $url := or .Params.external_link .RelPermalink }}
+<article class="entry">
+  {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>{{ end }}
+  <div>
+    <h3><a href="{{ $url }}">{{ .Title }}</a></h3>
+    {{ with .Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 160 }}<p>{{ . }}</p>{{ end }}
+    {{ if or (eq .Section "project") (eq .Section "event") }}
+      {{ with partial "author-names.html" . }}<p>{{ . }}</p>{{ end }}
+    {{ end }}
+  </div>
+</article>
